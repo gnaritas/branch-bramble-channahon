@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://branch-bramble-channahon-demo.up.railway.app/sitemap.xml
