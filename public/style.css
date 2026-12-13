@@ -117,3 +117,4 @@ form.contact button{align-self:flex-start}
 .foot p,.foot li{font-size:.92rem;color:#d9c6a4;margin-bottom:6px;list-style:none}
 .foot a{color:#e8d9bd}
 .footline{border-top:1px solid rgba(255,255,255,.15);max-width:1080px;margin:0 auto;padding:14px 18px 22px;font-size:.85rem;color:#c8b48e;text-align:center}
+.quote .qattrib{margin-top:12px;font-family:var(--sans);font-size:.9rem;color:var(--ink-2)}
